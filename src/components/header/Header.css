@@ -1,0 +1,138 @@
+h1 , p {
+    margin: 0;
+
+}
+
+
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 29px;
+    padding-left: 70px;
+    box-sizing: border-box;
+    align-items: center;
+    position: fixed;
+    width: 1440px;
+    color: #E5E5E5;
+    background-color:rgba(0, 0, 0, 0.200);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}
+
+#main-slider {
+    background-image: url("../../img/header-bg.png");
+    width: 1440px;
+    height: 600px;
+    display: flex;
+    align-items:end;
+}
+
+.main-slider-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 1440px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.main-wrapper {
+    width: 1440px;
+}
+
+.slider {
+    width: 1440px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    position: relative;
+    padding: 29px;
+    padding: 10px;
+}
+
+.slider-btn {
+    color: #E5E5E5;
+    background-color: #e5e5e53a;
+    border-radius: 6px;
+    border: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.slider-title{
+    color: #E5E5E5;
+    font-size: 36px;
+    font-family: lora;
+    margin-bottom: 13px;
+
+}
+.slider-comment{
+    color: #E5E5E5;
+    font-size: 12px;
+    line-height: 20px;
+    font-family: lora;
+    margin-bottom: 62px;
+   
+}
+.slider-container{
+     display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    padding-left: 70px;
+    
+}
+
+
+.dots{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-bottom: 70px;
+    
+}
+.dot{
+    border-radius:100%;
+    background-color:rgba(255, 255, 255, 0.205) ;
+    width: 8px;
+    height: 8px;
+    
+}
+.activated-dot{
+    background-color:rgb(255, 255, 255) ;
+}
+.slider-info-line{
+    width: 30px;
+    height: 1px;
+    background-color:white;
+}
+.slider-description{
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+    gap:5px;
+    font-family: lora;
+}
+.slider-description-info{
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    gap:5px;
+    font-family: lora;
+}
+.slider-info-date{
+    color: white;
+    font-size: 12px;
+    font-family: lora;
+}
