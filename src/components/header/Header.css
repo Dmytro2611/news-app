@@ -13,7 +13,7 @@ header {
     padding-left: 70px;
     box-sizing: border-box;
     align-items: center;
-    position: fixed;
+    position: absolute;
     width: 1440px;
     color: #E5E5E5;
     background-color:rgba(0, 0, 0, 0.200);
@@ -46,8 +46,12 @@ header {
     box-sizing: border-box;
 }
 
-.main-wrapper {
+.main-wrapper-wide {
     width: 1440px;
+}
+
+.main-wrapper-medium {
+    width: 1300px;
 }
 
 .slider {

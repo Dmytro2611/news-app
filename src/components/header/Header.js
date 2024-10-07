@@ -5,7 +5,7 @@ function Header() {
     return (
         <>
             <div className="container">
-                <div className="main-wrapper">
+                <div className="main-wrapper-wide">
                     <header>
                         <h1 className="runo">RUNO</h1>
 
