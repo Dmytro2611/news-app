@@ -1,0 +1,41 @@
+.contents {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    font-family: lora;
+    color: white;
+    padding-left: 70px;
+    padding-right: 208px;
+    padding-bottom: 106px;
+    padding-top: 106px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+footer {
+    background-color: #212529;
+}
+p{
+    margin-top: 18px;
+}
+.footer-topic{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 25px;
+}
+.sub-footer{
+    background-color: #343A40;
+    width: 1440px;
+    
+}
+.sub-footer-title{
+    font-size: 700;
+    font-size: 14px;
+    font-family: lora;
+    line-height: 17px;
+    color: white;
+    padding-top: 31px;
+    padding-left: 70px;
+    padding-bottom: 31px;
+}
