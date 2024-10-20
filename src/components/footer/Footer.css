@@ -16,26 +16,51 @@
 footer {
     background-color: #212529;
 }
-p{
+
+p {
     margin-top: 18px;
 }
-.footer-topic{
+
+.footer-topic {
     font-size: 18px;
     font-weight: 700;
     line-height: 25px;
 }
-.sub-footer{
+
+.sub-footer {
     background-color: #343A40;
     width: 1440px;
-    
+    display: flex;
+    justify-content: space-between;
+     align-items: center;
+     padding-top: 31px;
+     padding-left: 70px;
+     padding-bottom: 31px;
+     padding-right: 70px;
+     box-sizing: border-box;
 }
-.sub-footer-title{
+
+.sub-footer-title {
     font-size: 700;
     font-size: 14px;
     font-family: lora;
     line-height: 17px;
     color: white;
-    padding-top: 31px;
-    padding-left: 70px;
-    padding-bottom: 31px;
+
+}
+
+.footer-img-list {
+    display: flex;
+    margin-top: 15px;
+    gap: 18px;
+}
+
+.sub-footer-subscribe {
+    font-family: "Lora";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    text-align: right;
+    color: #E5E5E5;
+    margin: 0px;
 }

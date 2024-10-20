@@ -1,17 +1,23 @@
 import Header from './components/header/Header';
 import './App.css';
-import Main from './components/main/Main';
-import BigPost from "./components/big-post/BigPost";
-import EditorPick from './components/editor-pick/EditorPick';
-import Footer from  './components/footer/Footer';
+import Footer from './components/footer/Footer';
+import AboutUs from './components/about-us/AboutUs';
+import MainPage from "./pages/main-page/MainPage"
+import Article from './components/create-article/CreateArticle.js';
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+
 function App() {
   return (
     <>
-    <Header/>
-    <Main/>
-    <BigPost/>
-    <EditorPick/>
-    <Footer/>
+      <BrowserRouter>
+        <Header />
+        <Routes>
+          <Route path="/" element={<MainPage />} />
+          <Route path="/about" element={<AboutUs />} />
+          <Route path="/article" element={<Article />} />
+        </Routes>
+        <Footer />
+      </BrowserRouter>
     </>
   );
 }

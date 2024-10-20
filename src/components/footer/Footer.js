@@ -1,5 +1,10 @@
 import React from "react";
 import './Footer.css';
+import behance from "../../icons/behance.png";
+import facebook from "../../icons/facebook.png";
+import pinterest from "../../icons/pinterest.png";
+import twitter from "../../icons/twitter.png";
+import youtube from "../../icons/youtube.png";
 
 function Footer() {
     return (<>
@@ -23,12 +28,21 @@ function Footer() {
                             <p>191 Middleville Road,<br />
                                 NY 1001, Sydney<br />
                                 Australia</p>
-                        </div><div>
+                        </div>
+                        <div>
                             <h1 className="footer-topic">Connections</h1>
+                            <div className="footer-img-list">
+                                <img src={facebook} />
+                                <img src={twitter} />
+                                <img src={youtube} />
+                                <img src={pinterest} />
+                                <img src={behance} />
+                            </div>
                         </div>
                     </div>
                     <div className="sub-footer">
                         <h1 className="sub-footer-title">2021 | RUNO Publisher Studio</h1>
+                        <p className="sub-footer-subscribe">Subscribe Now</p>
                     </div>
                 </footer>
             </div>

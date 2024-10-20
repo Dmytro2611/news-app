@@ -2,9 +2,10 @@ h1 , p {
     margin: 0;
 
 }
-
-
-
+.nav-links  a{
+color:#E5E5E5;
+text-decoration: none;
+}
 header {
     display: flex;
     flex-direction: row;
@@ -139,4 +140,12 @@ header {
     color: white;
     font-size: 12px;
     font-family: lora;
+}
+
+.nav-active{
+    border-bottom: #D4A373 2px solid;
+}
+.header-img-list {
+    display: flex;
+    gap: 12px;
 }

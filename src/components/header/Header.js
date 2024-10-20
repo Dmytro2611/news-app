@@ -1,6 +1,11 @@
 import React from "react";
 import "./Header.css";
-
+import { NavLink } from "react-router-dom";
+import behance from "../../icons/behance.png";
+import facebook from "../../icons/facebook.png";
+import pinterest from "../../icons/pinterest.png";
+import twitter from "../../icons/twitter.png";
+import youtube from "../../icons/youtube.png";
 function Header() {
     return (
         <>
@@ -10,10 +15,17 @@ function Header() {
                         <h1 className="runo">RUNO</h1>
 
                         <nav className="nav-links">
-                            <a>Home</a>
-                            <a>About</a>
-                            <a>Articles</a>
+                            <NavLink to="/" className="nav-active">Home</NavLink>
+                            <NavLink to="/about">About</NavLink>
+                            <NavLink to="/article">Articles</NavLink>
                             <a>Contact Us</a>
+                            <div className="header-img-list">
+                                <img src={facebook} />
+                                <img src={twitter} />
+                                <img src={youtube} />
+                                <img src={pinterest} />
+                                <img src={behance} />
+                            </div>
                         </nav>
 
                     </header>

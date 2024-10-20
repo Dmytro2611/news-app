@@ -1,0 +1,39 @@
+.about-img {
+    width: 300px;
+    margin-left: 30px;
+    border-radius: 8px ;
+    margin-top: 30px;
+}
+
+.about-us-title {
+    color: #495057;
+    font-size: 28px;
+    font-family: lora;
+    font-weight: 700px;
+    margin-bottom: 90px;
+    text-align: center;
+
+
+}
+
+.about-us-description {
+    color: #495057;
+    font-size: 18px;
+    font-family: lora;
+    font-weight: 400px;
+
+ 
+}
+
+.about-us {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 149px;
+    margin-top: 150px;
+}
+
+.about-text {
+    flex-direction: column;
+    display: flex;
+}

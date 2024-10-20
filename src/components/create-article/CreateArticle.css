@@ -1,0 +1,114 @@
+.article {
+    margin-top: 150px;
+    margin-bottom: 149px;
+    color: #495057;
+    margin-bottom: 120px;
+    margin-bottom: 120px;
+    font-family: lora;
+
+}
+
+.article-form {
+    font-weight: 700px;
+    font-size: 18px;
+    line-height: 28px;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-weight: 600;
+}
+
+.article-input:not([type="file"]) {
+    background-color: rgba(128, 128, 128, 0.123);
+    border: none;
+    border-bottom: 2px solid #495057;
+
+    font-size: 18px;
+    font-weight: 700px;
+    color: #495057;
+}
+
+.img-placeholder {
+    background-color: rgba(128, 128, 128, 0.123);
+    padding: 25px;
+    border-radius: 8px;
+    width: 125px;
+}
+
+.incorrect-placeholder {
+    background-color: rgba(255, 11, 11, 0.123);
+    padding: 25px;
+    border-radius: 8px;
+    width: 125px;
+}
+
+.tag {
+    font-size: 12px;
+    border: 2px solid #495057;
+    padding: 4px;
+    margin: 0px;
+    border-radius: 8px;
+    font-weight: 900;
+}
+
+.tags {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.article-title {
+    font-size: 36px;
+    font-family: 700px;
+}
+
+.article-textarea {
+    background-color: rgba(128, 128, 128, 0.123);
+    height: 400px;
+    resize: none;
+    border: none;
+    border-bottom: 2px solid #495057;
+    font-size: 18px;
+    font-weight: 700px;
+    color: #495057;
+}
+
+.incorrect-article-textarea {
+    background-color: rgba(255, 11, 11, 0.123);
+    border: none;
+    border-bottom: 2px solid #ff1e00;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 700px;
+    color: #495057;
+}
+
+.incorrect-input:not([type="file"]) {
+    background-color: rgba(255, 11, 11, 0.123);
+    border: none;
+    border-bottom: 2px solid #ff1e00;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 700px;
+    color: #495057;
+}
+
+.article-btn {
+    display: flex;
+    align-items: start;
+    border: 2px solid #495057;
+    font-size: 18px;
+    font-weight: 700px;
+    color: #495057;
+    width: 95px;
+    padding: 10px;
+    margin-top: 5px;
+    text-align: center;
+    padding-right: 15px;
+    border-radius: 4px;
+    padding-left: 15px;
+}
