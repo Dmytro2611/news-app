@@ -1,11 +1,14 @@
-h1 , p {
+h1,
+p {
     margin: 0;
 
 }
-.nav-links  a{
-color:#E5E5E5;
-text-decoration: none;
+
+.nav-links a {
+    color: #E5E5E5;
+    text-decoration: none;
 }
+
 header {
     display: flex;
     flex-direction: row;
@@ -17,14 +20,14 @@ header {
     position: absolute;
     width: 1440px;
     color: #E5E5E5;
-    background-color:rgba(0, 0, 0, 0.200);
+    background-color: rgba(0, 0, 0, 0.200);
 }
 
 .nav-links {
     display: flex;
     gap: 30px;
     align-items: center;
-
+    gap: 17px;
 }
 
 #main-slider {
@@ -32,7 +35,7 @@ header {
     width: 1440px;
     height: 600px;
     display: flex;
-    align-items:end;
+    align-items: end;
 }
 
 .main-slider-wrapper {
@@ -76,76 +79,93 @@ header {
     padding-top: 5px;
     padding-bottom: 5px;
 }
-.slider-title{
+
+.slider-title {
     color: #E5E5E5;
     font-size: 36px;
     font-family: lora;
     margin-bottom: 13px;
 
 }
-.slider-comment{
+
+.slider-comment {
     color: #E5E5E5;
     font-size: 12px;
     line-height: 20px;
     font-family: lora;
     margin-bottom: 62px;
-   
+
 }
-.slider-container{
-     display: flex;
+
+.slider-container {
+    display: flex;
     justify-content: center;
     box-sizing: border-box;
     padding-left: 70px;
-    
+
 }
 
 
-.dots{
+.dots {
     display: flex;
     flex-direction: row;
     gap: 10px;
     margin-bottom: 70px;
-    
+
 }
-.dot{
-    border-radius:100%;
-    background-color:rgba(255, 255, 255, 0.205) ;
+
+.dot {
+    border-radius: 100%;
+    background-color: rgba(255, 255, 255, 0.205);
     width: 8px;
     height: 8px;
-    
+
 }
-.activated-dot{
-    background-color:rgb(255, 255, 255) ;
+
+.activated-dot {
+    background-color: rgb(255, 255, 255);
 }
-.slider-info-line{
+
+.slider-info-line {
     width: 30px;
     height: 1px;
-    background-color:white;
+    background-color: white;
 }
-.slider-description{
+
+.slider-description {
     display: flex;
     flex-direction: row;
-    align-items:start;
-    gap:5px;
+    align-items: start;
+    gap: 5px;
     font-family: lora;
 }
-.slider-description-info{
+
+.slider-description-info {
     display: flex;
     flex-direction: row;
-    align-items:center;
-    gap:5px;
+    align-items: center;
+    gap: 5px;
     font-family: lora;
 }
-.slider-info-date{
+
+.slider-info-date {
     color: white;
     font-size: 12px;
     font-family: lora;
 }
 
-.nav-active{
+.nav-active {
     border-bottom: #D4A373 2px solid;
 }
+
 .header-img-list {
     display: flex;
     gap: 12px;
+}
+
+.nav-line {
+    width: 1px;
+    height: 20px;
+    background-color: white;
+    
 }

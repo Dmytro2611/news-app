@@ -39,13 +39,6 @@ label {
     width: 125px;
 }
 
-.incorrect-placeholder {
-    background-color: rgba(255, 11, 11, 0.123);
-    padding: 25px;
-    border-radius: 8px;
-    width: 125px;
-}
-
 .tag {
     font-size: 12px;
     border: 2px solid #495057;
@@ -53,6 +46,13 @@ label {
     margin: 0px;
     border-radius: 8px;
     font-weight: 900;
+    transition: 0.3s;
+}
+
+.choosen-tag {
+    background-color: #495057;
+    color: white;
+    border: 2px solid black;
 }
 
 .tags {
@@ -81,7 +81,6 @@ label {
     background-color: rgba(255, 11, 11, 0.123);
     border: none;
     border-bottom: 2px solid #ff1e00;
-    padding-top: 10px;
     font-size: 18px;
     font-weight: 700px;
     color: #495057;
@@ -91,11 +90,25 @@ label {
     background-color: rgba(255, 11, 11, 0.123);
     border: none;
     border-bottom: 2px solid #ff1e00;
-    padding-top: 10px;
     font-size: 18px;
     font-weight: 700px;
     color: #495057;
 }
+.incorrect-amount{
+    background-color: #ffcc99c5;
+    border: none;
+    border-bottom: 2px solid #CC9900;
+    font-size: 18px;
+    font-weight: 700px;
+    color: #CC6600;
+}
+/* .incorrect-placeholder {
+    background-color: rgba(255, 11, 11, 0.123);
+    padding: 25px;
+    border-radius: 8px;
+    width: 125px;
+} */
+
 
 .article-btn {
     display: flex;
@@ -111,4 +124,21 @@ label {
     padding-right: 15px;
     border-radius: 4px;
     padding-left: 15px;
+}
+
+.error-label {
+    color: rgb(138, 65, 65);
+    font-weight: 700;
+    font-family: Lora;
+    font-size: 24px;
+}
+.error-amount-label{
+    color: #CC9900;
+    font-weight: 700;
+    font-family: Lora;
+    font-size: 24px;
+}
+.cover-img {
+    max-width: 400px;
+
 }

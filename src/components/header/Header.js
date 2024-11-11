@@ -6,6 +6,8 @@ import facebook from "../../icons/facebook.png";
 import pinterest from "../../icons/pinterest.png";
 import twitter from "../../icons/twitter.png";
 import youtube from "../../icons/youtube.png";
+import searchIcon from "../../icons/search.png";
+
 function Header() {
     return (
         <>
@@ -15,16 +17,19 @@ function Header() {
                         <h1 className="runo">RUNO</h1>
 
                         <nav className="nav-links">
-                            <NavLink to="/" className="nav-active">Home</NavLink>
-                            <NavLink to="/about">About</NavLink>
-                            <NavLink to="/article">Articles</NavLink>
+                            <NavLink to="/" className={(navData) => navData.isActive ? "nav-active" : ""}>Home</NavLink>
+                            <NavLink to="/about" className={(navData) => navData.isActive ? "nav-active" : ""}>About</NavLink>
+                            <NavLink to="/article" className={(navData) => navData.isActive ? "nav-active" : ""}>Articles</NavLink>
                             <a>Contact Us</a>
+                            <div className="nav-line"></div>
                             <div className="header-img-list">
                                 <img src={facebook} />
                                 <img src={twitter} />
                                 <img src={youtube} />
                                 <img src={pinterest} />
                                 <img src={behance} />
+                                <div className="nav-line"></div>
+                                <img src={searchIcon} />
                             </div>
                         </nav>
 

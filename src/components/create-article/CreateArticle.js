@@ -1,44 +1,97 @@
-import React from "react";
+import React, { useState } from "react";
 import "./CreateArticle.css";
 import img_placeholder from "../../img/img-placeholder.svg";
 
 function Article() {
+    const [title, setTitle] = useState("");
+    const [author, setAuthor] = useState("");
+    const [articleText, setArticleText] = useState("");
+    const [selectedTags, setSelectedTags] = useState([]);
+
+    const [titleError, setTitleError] = useState("");
+    const [authorError, setAuthorError] = useState("");
+    const [articleTextError, setArticleTextError] = useState("");
+    const [tagError, setTagError] = useState("");
+
+    const onTitleChange = (event) => setTitle(event.target.value);
+    const onAuthorChange = (event) => setAuthor(event.target.value);
+    const onTextChange = (event) => setArticleText(event.target.value);
+
+    const onArticleTitleCreate = (event) => {
+        event.preventDefault();
+        let hasError = false;
+
+        if (title === "") {
+            setTitleError("Please fill the title!");
+            hasError = true;
+        } else {
+            setTitleError("");
+        }
+
+        if (author === "") {
+            setAuthorError("Please fill the author!");
+            hasError = true;
+        } else {
+            setAuthorError("");
+        }
+
+        if (articleText === "") {
+            setArticleTextError("Please fill the article text!");
+            hasError = true;
+        } else if (articleText.length < 1600) {
+            setArticleTextError("Article must have at least 1600 characters!");
+            hasError = true;
+        } else {
+            setArticleTextError("");
+        }
+
+        if (selectedTags.length < 1) {
+            setTagError("Please choose at least one tag!");
+        }
+    };
+
     return (
-        <>
-            <div className="container">
-                <div className="main-wrapper-medium">
-                    <section className="article">
-                        <h1 className="article-title">Create article</h1>
-                        <form className="article-form">
-                            <label>Title</label>
-                            <input type="text" className="incorrect-input article-input" />
-                            <label>Image</label>
-                            <img src={img_placeholder} className="img-placeholder incorrect-placeholder" />
-                            <input type="file" className="file-upload incorrect-input article-input" />
-                            <label>Author</label>
-                            <input type="text " className="incorrect-input article-input" />
-                            <label>Tags</label>
-                            <div className="tags">
-                                <p className="tag">ADVENTURE</p>
-                                <p className="tag">NATURE</p>
-                                <p className="tag">SPORT</p>
-                                <p className="tag">TRAVEL</p>
-                                <p className="tag">FASHION</p>
-                                <p className="tag">TECHNOLOGY</p>
-                                <p className="tag">ART</p>
-                                <p className="tag">BEAUTY</p>
-                            </div>
-                            <label>Article Text</label>
-                            <textarea className="article-textarea incorrect-article-textarea">
+        <div className="container">
+            <div className="main-wrapper-medium">
+                <section className="article">
+                    <h1 className="article-title">Create article</h1>
+                    <form className="article-form" onSubmit={onArticleTitleCreate}>
+                        <label>Title</label>
+                        <input
+                            type="text"
+                            value={title}
+                            onChange={onTitleChange}
+                            className={`article-input ${titleError ? "incorrect-input" : ""}`}
+                        />
+                        <label className="error-label">{titleError}</label>
 
-                            </textarea>
-                            <button className="article-btn">Publish</button>
-                        </form>
+                        <label>Author</label>
+                        <input
+                            type="text"
+                            value={author}
+                            onChange={onAuthorChange}
+                            className={`article-input ${authorError ? "incorrect-input" : ""}`}
+                        />
+                        <label className="error-label">{authorError}</label>
 
-                    </section>
-                </div>
+                        <label>Article Text</label>
+                        <textarea
+                            value={articleText}
+                            onChange={onTextChange}
+                            className={`article-textarea ${articleTextError === "Please fill the article text!" ? "incorrect-article-textarea" : ""} ${articleTextError === "Article must have at least 1600 characters!" ? "incorrect-amount" : ""}`}
+
+                        ></textarea>
+                        <label
+                            className={`${articleTextError === "Please fill the article text!" ? "error-label" : "error-amount-label"}`}>
+                            {articleTextError}
+                        </label>
+
+                        <button type="submit" className="article-btn">Publish</button>
+                    </form>
+                </section>
             </div>
-        </>
-    )
+        </div>
+    );
 }
+
 export default Article;
