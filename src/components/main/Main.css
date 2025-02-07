@@ -32,6 +32,7 @@
     margin-top: 30px;
     color: #495057;
     position: relative;
+    max-width: 1440px;
 }
 
 .blog-text {
@@ -71,9 +72,26 @@
 .blog-list-top {
     display: flex;
     flex-direction: row;
-    
+    flex-wrap: wrap;
 }
-.blog-list-botton{
-    display: flex;
-    flex-direction: row;
-}
+
+.blog-list-top {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px; 
+  }
+  
+  .blog {
+    transition: transform 0.3s;
+  }
+
+  .blog:hover .blog-image{
+    transform: scale(1.05);
+  }
+  
+  .blog-image{
+    overflow: hidden;
+    transition: transform 0.3s;
+    width: 300px;
+    box-sizing: border-box;
+  }

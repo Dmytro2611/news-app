@@ -94,7 +94,8 @@ label {
     font-weight: 700px;
     color: #495057;
 }
-.incorrect-amount{
+
+.incorrect-amount {
     background-color: #ffcc99c5;
     border: none;
     border-bottom: 2px solid #CC9900;
@@ -102,6 +103,7 @@ label {
     font-weight: 700px;
     color: #CC6600;
 }
+
 /* .incorrect-placeholder {
     background-color: rgba(255, 11, 11, 0.123);
     padding: 25px;
@@ -111,13 +113,10 @@ label {
 
 
 .article-btn {
-    display: flex;
-    align-items: start;
     border: 2px solid #495057;
     font-size: 18px;
     font-weight: 700px;
     color: #495057;
-    width: 95px;
     padding: 10px;
     margin-top: 5px;
     text-align: center;
@@ -132,13 +131,30 @@ label {
     font-family: Lora;
     font-size: 24px;
 }
-.error-amount-label{
+
+.error-amount-label {
     color: #CC9900;
     font-weight: 700;
     font-family: Lora;
     font-size: 24px;
 }
+
 .cover-img {
     max-width: 400px;
 
+}
+
+.module-window-container {
+    display: flex;
+    justify-content: center;
+}
+
+.module-window {
+    position: fixed;
+    top: 20px;
+    background-color: rgba(255, 255, 255, 0.747);
+    border-radius: 6px;
+    padding: 10px;
+    border: 2px black solid;
+    color: rgb(2, 44, 2);
 }

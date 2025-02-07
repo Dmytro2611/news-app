@@ -1,129 +1,68 @@
-import React from "react";
-import "./Main.css"
-import blog1 from "../../img/blog1.png"
+import React, { useEffect, useState } from "react";
+import "./Main.css";
+import blog1 from "../../img/blog1.png";
+import blog2 from "../../img/blog2.png";
+import blog3 from "../../img/blog3.png";
+import blog4 from "../../img/blog4.png";
+import blog5 from "../../img/blog5.png";
+import blog6 from "../../img/blog6.png";
+import blog7 from "../../img/blog7.png";
+import blog8 from "../../img/blog8.png";
+import { NavLink } from "react-router-dom";
 
 function Main() {
-    return (
-        <>
-            <div className="container">
-                <div className="main-wrapper-medium">
-                    <section id="main-content">
-                        <h1 className="main-title">Popular topics</h1>
-                        <nav className="main-content-nav">
-                            <div className="left-side-nav">
-                                <p className="activated-btn">All</p>
-                                <p>Adventure</p>
-                                <p>Travel</p>
-                                <p>Fashion</p>
-                                <p>Technology</p>
-                                <p>Branding</p>
-                            </div>
-                            <p>View All</p>
-                        </nav>
-                        <div className="blog-list-top">
-                            <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">ADVENTURE</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">Dream destinations to visit this<br />
-                                    year in Paris</h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                            <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">TRAVEL</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">Breathtaking first-person photos<br />
-                                around Europe
-                                    </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                            <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">TECHNOLOGY</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">What collectors need to know about<br />
-                                authenticity
-                                   </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                                   <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">FASHION</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">Instagram artists with great<br />
-                                photography skills
-                                   </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                        </div>
-                        <div className="blog-list-botton">
-                        <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">ADVENTURE</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">Thins to know before visiting<br />
-                                Cave in Germany
-                                   </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                            <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">FASHION</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">Nina Smith vibrant work collab
-                                with Nike Dunk<br />
-                                    </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                            <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">TECHNOLOGY</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">Richard Norton photorealistic<br />
-                                rendering as real photos
-                                  </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                            <div className="blog">
-                                <img className="blog-image" src={blog1}></img>
-                                <p className="blog-label">FASHION</p>
-                                <p className="blog-data">08.08.2021</p>
-                                <h1 className="blog-title">25 quality collectors toys inspired<br />
-                                by famous films
-                                    </h1>
-                                <p className="blog-text">Progressively incentivize cooperative systems through<br />
-                                    technically sound functionalities. Credibly productivate<br />
-                                    seamless data with flexible schemas.</p>
-                                   
-                            </div>
-                        </div>
-                    </section>
-                </div>
+  const [articleList, setArticleList] = useState([]);
+
+  useEffect(() => {
+    setTimeout(() => {
+      const data = localStorage.getItem("ArticleList");
+      const jsonData = JSON.parse(data);
+      setArticleList(jsonData);
+    }, 500);
+  }, []);
+
+
+  return (
+    <>
+      <div className="container">
+        <div className="main-wrapper-medium">
+          <section id="main-content">
+            <h1 className="main-title">Popular topics</h1>
+            <nav className="main-content-nav">
+              <div className="left-side-nav">
+                <p className="activated-btn">All</p>
+                <p>Adventure</p>
+                <p>Travel</p>
+                <p>Fashion</p>
+                <p>Technology</p>
+                <p>Branding</p>
+              </div>
+              <p>View All</p>
+            </nav>
+
+            <div className="blog-list-top">
+              {articleList == null ?
+                <h1> Server Error</h1>
+                : 
+                  articleList.map((blog, index) => (
+                    <NavLink to={`/article/page/${blog.id}`} style={{ textDecoration: "none" }}>
+                      <div key={index} className="blog">
+                        <img className="blog-image" src={blog.coverImageUrl} alt="blog" />
+                        <p className="blog-label">{blog.label}</p>
+                        <p className="blog-data">{blog.date}</p>
+                        <h1 className="blog-title">{blog.title}</h1>
+                        <p className="blog-text">{blog.text}</p>
+                      </div>
+                    </NavLink>
+                  ))
+                }
+
             </div>
-        </>
-    )
+          </section>
+        </div>
+      </div>
+    </>
+  );
 }
 
 export default Main;
